@@ -17,8 +17,6 @@
 - Food Fermenter
   - Automates Fermenting / Brewing recipes
 
----
-
 ## Contribution
 - Bug Reports
   - Please open an issue with a detailed description of the bug and steps to reproduce.
