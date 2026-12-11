@@ -6,8 +6,6 @@
 ![CurseForge Downloads](https://img.shields.io/curseforge/dt/1460406?style=flat&logo=curseforge&label=CurseForge)
 ![Modrinth Downloads](https://img.shields.io/modrinth/dt/immersive-cooking-adoon?style=flat&logo=modrinth&label=Modrinth)
 
----
-
 ## Downloads
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-cookfarm)
 - [Modrinth](https://modrinth.com/mod/immersive-cooking-adoon)
